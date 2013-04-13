@@ -1,4 +1,15 @@
-DroidPlanner connects to the APm board on the drone via Wifi. To do that you must be able to access the Telemetry data via a TCP connection. There are multiple ways to do this, let's go trough some of them:
+DroidPlanner connects to the APM board on the drone via Wifi or USB.  Let's do a quick explanation of how to do that
+
+# USB
+To connect via USB you will need a USB On-the-Go cable like the on in the following picture. Connect a 3DR module to the Android device via this cable and droiplanner should pop up. From there you just need to hit "Connect". 
+![](http://api.ning.com/files/D7OtuoxqP975TUE3WXJ8hDVCaED6tltfRmxI5bnnXwPbbHGzNEvLyuG0xUYaSX0tHdusE3vlc-dOdkeLCnxy2Lx73dM6NVOQ/IMG_20130407_184406.jpg?width=750)
+
+(Thanks for user afernan for this picture)
+Here is a video explaining it:
+[http://vimeo.com/63518230](http://vimeo.com/63518230)
+
+# TCP
+There are multiple ways to connect via a TCP connection, let's go trough some of them:
 
 * EthernetGCS board - This is probably the best option since it has a 3DR RF module already on board, just plug and play.
 
