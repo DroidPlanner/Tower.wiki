@@ -1,6 +1,7 @@
 ## Minimum requirements
 * There is one **must** requirement that is Android 4.0 or up. 
 * You will need USB host also if you want to use a 3DR telemetry module directly, without USB you still can use a TCP connection. 
+* I use a 7 inch tablet for development, so I would suggest you get one that is at least this size.
 
 ## List of know compatible devices
 Here is a list of Android device know to have compatibility with DroidPlanner:
