@@ -1,7 +1,17 @@
 DroidPlanner connects to the APM board on the drone via Wifi or USB.  Let's do a quick explanation of how to do that
 
 # USB
-To connect via USB you will need a USB On-the-Go cable like the on in the following picture. Connect a 3DR module to the Android device via this cable and droiplanner should pop up. From there you just need to hit "Connect". 
+To connect via USB you will need a USB On-the-Go cable and a 3DR telemetry module like the on in the following picture.
+* 3DR Radio USB "Ground" module
+
+![3dr](https://store.diydrones.com/v/vspfiles/photos/BR-3DRUSB915-2T.jpg)
+
+USB OTG cable
+
+![usb](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToUFZeXaJ6CXGqcQsZ1IT8u8HSBIQ6LgMZKcR-hcKzfIqt0n4Vew)
+
+
+ Connect a 3DR module to the Android device via this cable and droiplanner should pop up. From there you just need to hit "Connect". 
 ![](http://api.ning.com/files/D7OtuoxqP975TUE3WXJ8hDVCaED6tltfRmxI5bnnXwPbbHGzNEvLyuG0xUYaSX0tHdusE3vlc-dOdkeLCnxy2Lx73dM6NVOQ/IMG_20130407_184406.jpg?width=750)
 
 (Thanks for user afernan for this picture)
