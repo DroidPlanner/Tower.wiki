@@ -8,6 +8,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Galaxy Note 2
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
+* Galaxy Note 10.1 With RFD900( bench tested only. Flight modes and RC controls need more testing)
 
 ## Compatible only with a TCP connection (without USB)
 * Samsung Galaxy S2
