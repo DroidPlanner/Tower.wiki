@@ -3,3 +3,4 @@
 * [Compatible devices](https://github.com/arthurbenemann/droidplanner/wiki/Compatible-Devices).
 * [Offline maps](https://github.com/arthurbenemann/droidplanner/wiki/Offline-Maps).
 * [Publications](https://github.com/arthurbenemann/droidplanner/wiki/DiyDrones-Publications).
+* [List of Developers](https://github.com/arthurbenemann/droidplanner/wiki/Developers).
