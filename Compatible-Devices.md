@@ -10,6 +10,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * T-pad tablet IS701/IS709C
 * Asus TF300T and TF300TG
 * Galaxy Note 10.1 With RFD900( bench tested only. Flight modes and RC controls need more testing, but it should be also compatible with the 3DR module
+* Samsung Galaxy Tab 10.1 (GT-P7500)
 *  Xperia Z
 
 If your phone usb connection doesn't work you can try this out:
