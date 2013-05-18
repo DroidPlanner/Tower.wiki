@@ -3,3 +3,4 @@ Here is a list of everyone that has directly contributed to the project.
 * Jared Reabow - Graphic assets
 * Andreas (Mevel) - German Translation
 * Andrew - Russian Translation
+* Wizarddd - Greek Translation
