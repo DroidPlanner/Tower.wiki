@@ -13,6 +13,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Tab 10.1 (GT-P7500)
 * Samsung Galaxy S3
 *  Xperia Z
+ A13 tablet (cheapes at deal extreem) 
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
