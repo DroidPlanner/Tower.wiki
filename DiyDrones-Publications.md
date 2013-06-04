@@ -1,4 +1,5 @@
 Here is a list of all DiyDrones  publications of Droidplanner:
+* [TBS Discovery Build + Android droidplanner](http://www.diydrones.com/profiles/blogs/tbs-discovery-build-android-droidplanner)
 * [Flying without a RC transmitter](http://diydrones.com/profiles/blogs/flying-without-a-rc-transmitter)
 * [[Update] DroidPlanner v0.8.0](http://diydrones.com/profiles/blogs/update-droidplanner-v0-8-0)
 * [[Update] DroidPlanner v0.7.5](http://diydrones.com/profiles/blogs/update-droidplanner-v0-7-5)
