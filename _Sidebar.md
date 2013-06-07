@@ -1,11 +1,11 @@
-#### Users
+**Users**
 * [How to connect](https://github.com/arthurbenemann/droidplanner/wiki/How-to-connect).
 * [Compatible devices](https://github.com/arthurbenemann/droidplanner/wiki/Compatible-Devices).
 * [Offline maps](https://github.com/arthurbenemann/droidplanner/wiki/Offline-Maps).
 
-#### Developers
+**Developers**
 * [How to setup the IDE/code](https://github.com/arthurbenemann/droidplanner/wiki/Build-Setup).
 * [How to use GIT](https://github.com/arthurbenemann/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
 
-#### Other
+**Other**
 * [Publications](https://github.com/arthurbenemann/droidplanner/wiki/DiyDrones-Publications).
