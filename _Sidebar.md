@@ -6,6 +6,7 @@
 **Developers**
 * [How to setup the IDE/code](https://github.com/arthurbenemann/droidplanner/wiki/Build-Setup).
 * [How to use GIT](https://github.com/arthurbenemann/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
+* [Developers](https://github.com/arthurbenemann/droidplanner/wiki/Developers)
 
 **Other**
 * [Publications](https://github.com/arthurbenemann/droidplanner/wiki/DiyDrones-Publications).
