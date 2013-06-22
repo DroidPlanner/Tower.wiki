@@ -9,4 +9,4 @@
 * [List of Developers](https://github.com/arthurbenemann/droidplanner/wiki/Developers)
 
 **Other**
-* [Publications](https://github.com/arthurbenemann/droidplanner/wiki/DiyDrones-Publications).
+* [Publications](https://github.com/arthurbenemann/droidplanner/wiki/Publications).
