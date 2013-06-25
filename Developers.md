@@ -1,8 +1,17 @@
 Here is a list of everyone that has directly contributed to the project.
+
+##### Code:
 * Arthur Benemann - Main developer
-* Realbuxtehuder  - HUD developer
+* Realbuxtehuder  - Main developer
 * Helibot - Serial comunication
+
+##### Graphics
 * Jared Reabow - Graphic assets
+* Tisseyre - Graphic assets
+
+##### Translations:
+* fpvcuritiba - Portuguese Translation
+* jvictorfc - Portuguese Translation
 * Dvoreckis - Latvian Translation
 * Andreas (Mevel) - German Translation
 * Andrew - Russian Translation
