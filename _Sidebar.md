@@ -1,6 +1,7 @@
 **Users**
 * [How to connect](https://github.com/arthurbenemann/droidplanner/wiki/How-to-connect).
 * [Compatible devices](https://github.com/arthurbenemann/droidplanner/wiki/Compatible-Devices).
+* [Record Me](https://github.com/arthurbenemann/droidplanner/wiki/RecordMe).
 * [Offline maps](https://github.com/arthurbenemann/droidplanner/wiki/Offline-Maps).
 
 **Developers**
