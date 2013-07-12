@@ -1,5 +1,5 @@
 This is an interesting feature, you record a path and make you UAV follow it. I'll describe how it works:
-Enable GPS on your Android Device
+* Enable GPS on your Android Device
 * Go to the planning screen
 * Click on RECORD
 * Walk around
