@@ -7,7 +7,7 @@
 **Guide**
 * [Flight Data](https://github.com/arthurbenemann/droidplanner/wiki/Flight-Data)
 * [Planning](https://github.com/arthurbenemann/droidplanner/wiki/Planning)
-** [Record Me](https://github.com/arthurbenemann/droidplanner/wiki/Record-Me).
+ * [Record Me](https://github.com/arthurbenemann/droidplanner/wiki/Record-Me).
 * [Parameters](https://github.com/arthurbenemann/droidplanner/wiki/Parameters)
 * [RC and Camera](https://github.com/arthurbenemann/droidplanner/wiki/RC_and_camera)
 * [GCP](https://github.com/arthurbenemann/droidplanner/wiki/GCP)
