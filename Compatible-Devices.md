@@ -13,6 +13,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Tab 10.1 (GT-P7500)
 * Samsung Galaxy S3
 * Samsung Galaxy S4
+* Samsung Galaxy Nexus
 * Xperia Z
 * A13 tablet (cheapes at deal extreem) 
 * Google Nexus 7
