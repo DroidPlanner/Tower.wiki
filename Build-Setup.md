@@ -13,6 +13,13 @@ Goto the [Android SDK website](http://developer.android.com/sdk/index.html)
 Extract the files in he ZIP files to a folder in your PC. Open the Eclipse program in "./eclipse/eclipse.exe"
 [[/Images/setupEclipse8.png]]
 
+Now we have to download the google services library (which contains our maps), to do it open the Android SDK Manager by clicking on the following button
+
+![](http://s9.postimg.org/7ugz0o1cf/Screenshot_from_2013_08_26_00_33_59.png)
+
+In the SDK manager window scroll down and install the Google Play Services library by checking it an hitting Install Packages. Follow the following screens to complete the process
+![](http://s22.postimg.org/c1yyu96u9/Screenshot_from_2013_08_26_00_31_57.png)
+
 Import the DroidPlanner project into Eclipse.
 [[/Images/setupEclipse1.png]]
 [[/Images/setupEclipse2.png]]
