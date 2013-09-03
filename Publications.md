@@ -1,4 +1,5 @@
 Here is a list of all publications of Droidplanner on the internet:
+* [[Update] DroidPlanner v0.14.2](http://diydrones.com/profiles/blogs/update-droidplanner-v0-14-2)
 * [[Update] DroidPlanner v0.12.3](http://diydrones.com/profiles/blogs/update-droidplanner-v0-12-3)
 * [[Update] DroidPlanner v0.11.4](http://diydrones.com/profiles/blogs/update-droidplanner-v0-11-4)
 * [[Update] DroidPlanner v0.9.1](http://diydrones.com/profiles/blogs/update-droidplanner-v0-9-1)
