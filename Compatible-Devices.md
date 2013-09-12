@@ -11,12 +11,12 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Asus TF300T and TF300TG
 * Galaxy Note 10.1 With RFD900( bench tested only. Flight modes and RC controls need more testing, but it should be also compatible with the 3DR module
 * Samsung Galaxy Tab 10.1 (GT-P7500)
-* Samsung Galaxy S3
+* Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4
 * Samsung Galaxy Nexus
 * Xperia Z
 * A13 tablet (cheapes at deal extreem) 
-* Google Nexus 7
+* Google Nexus 7 (2012) - 7" tablet, micro USB, needs adapter
 * Acer Iconia A510
 * Acer Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
 
