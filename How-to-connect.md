@@ -21,7 +21,7 @@ Here is a video explaining it:
 # Bluetooth
 The first step to connect via Bluetooth is to get a Bluetooth/serial module, here are some options:
 * DealExtreme - http://dx.com/p/jy-mcu-arduino-bluetooth-wireless-serial-port-module-104299
-* SparkFun - https://www.sparkfun.com/short/10253‎
+* SparkFun - https://www.sparkfun.com/products/10269
  
 Now you have two options to connect to your ArduPilot (All the hardware parts are bold):
 * APM<==>**3DR module**<=3DR RF link=>**3DR module** / **Bluetooth module**<==Bluetooth==>Android Phone/Tablet
