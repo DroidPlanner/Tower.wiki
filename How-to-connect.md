@@ -18,6 +18,24 @@ USB OTG cable
 Here is a video explaining it:
 [http://vimeo.com/63518230](http://vimeo.com/63518230)
 
+# Bluetooth
+The first step to connect via Bluetooth is to get a Bluetooth/serial module, here are some options:
+* DealExtreme - http://dx.com/p/jy-mcu-arduino-bluetooth-wireless-serial-port-module-104299
+* SparkFun - https://www.sparkfun.com/short/10253‎
+ 
+Now you have two options to connect to your ArduPilot (All the hardware parts are bold):
+* APM<==>**3DR module**<=3DR RF link=>**3DR module** / **Bluetooth module**<==Bluetooth==>Android Phone/Tablet
+* APM<==>**Bluetooth module**<==Bluetooth==>Android Phone/Tablet
+
+For both methods you need to set your Bluetooth module to output a baud-rate of 56700. To do this check the datasheet of the module. On the dealextreme module you can do the following: 
+>These adapters come preconfigured for 9600 baud, you'll need to change them to 57600. To do this, temporarily connect the provided cable to a FTDI serial adapter, connect to the device at 9600 baud and then paste in the following string "AT+BAUD7"<return>. If the device responds with OK57600, you are good to go, otherwise try again.
+
+Now i'll just explain how to do the connections first method, especially the inner bridge between the 3DR and bluetooth modules. Just connect them as the following picture:
+![](http://api.ning.com/files/rRlLHC*Dey3RRzWb2OfVscsuQk9p7oK0nOP1Y8kIfcOqSax9WbyNmishAdXYB322vsLXTH1l6s3d5R5m58To3BFIz0rR0oM0/easyConnect.jpg)
+You also need to connect a 5V source to the VCC and GND pins (maybe a battery and a Servo BEC).
+
+Now to finish the connection power up your bridge device. Go to Android settings and pair your device with the Bluetooth module ( the default PIN is 1234 normally). On DroidPlanner go to the settings and select the connection type as Bluetooth. Back on the main screen you should be able to just select Connect to make it communicate.
+
 # TCP
 There are multiple ways to connect via a TCP connection, let's go trough some of them:
 
