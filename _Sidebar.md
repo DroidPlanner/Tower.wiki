@@ -1,6 +1,7 @@
 **Quick Guide**
 * [How to connect](https://github.com/arthurbenemann/droidplanner/wiki/How-to-connect).
 * [Compatible devices](https://github.com/arthurbenemann/droidplanner/wiki/Compatible-Devices).
+* [DroidPlanner forum](http://ardupilot.com/forum/viewforum.php?f=15).
 
 **Guide**
 * [Flight Data](https://github.com/arthurbenemann/droidplanner/wiki/Flight-Data)
