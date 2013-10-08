@@ -19,6 +19,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Nexus
 
 * Xperia Z
+* Xperia Z1
 * A13 tablet (cheapes at deal extreem) 
 * Google Nexus 7 (2012) - 7" tablet, micro USB, needs adapter
 * Acer Iconia A510
