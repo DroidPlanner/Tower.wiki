@@ -17,7 +17,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy Nexus
-* Samsung Galaxy S Advance (I9070), with XBee 2.4GHz & Bluetooth, NO USB support
+
 
 * Xperia Z
 * Xperia Z1
@@ -31,5 +31,6 @@ If your phone usb connection doesn't work you can try this out:
 
 ## Compatible only with a TCP connection (without USB)
 * Samsung Galaxy S2
+* Samsung Galaxy S Advance (I9070), with XBee 2.4GHz & Bluetooth, NO USB support
 
 If you have a device that runs DroidPlanner please add it to the list.
