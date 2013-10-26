@@ -6,6 +6,8 @@
 ## List of know compatible devices
 Here is a list of Android device know to have compatibility with DroidPlanner:
 
+* Nexus 7 (2013) - This is our reference tablet
+* Google Nexus 7 (2012)
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
 * Asus TF300T and TF300TG
@@ -17,12 +19,9 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy Nexus
-
-
 * Xperia Z
 * Xperia Z1
 * A13 tablet (cheapes at deal extreem) 
-* Google Nexus 7 (2012) - 7" tablet, micro USB, needs adapter
 * Acer Iconia A510
 * Acer Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
 
@@ -30,7 +29,7 @@ If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
 
 ## Compatible only with a TCP connection (without USB)
-* Samsung Galaxy S2
+* Samsung Galaxy S2 - maybe it work s via USB as well, because the one I tested had a problematic USB port
 * Samsung Galaxy S Advance (I9070), with XBee 2.4GHz & Bluetooth, NO USB support
 
 If you have a device that runs DroidPlanner please add it to the list.
