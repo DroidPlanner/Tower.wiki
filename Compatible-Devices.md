@@ -24,7 +24,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * A13 tablet (cheapes at deal extreem) 
 * Acer Iconia A510
 * Acer Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
-* Asus Memo Pad 7 - OTG cable with power needed with rooted kernal and USB Host Diagnostics app
+* Asus Memo Pad 7 - OTG cable with power needed and rooted kernal with USB Host Diagnostics app
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
