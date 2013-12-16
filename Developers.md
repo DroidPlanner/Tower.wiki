@@ -4,6 +4,7 @@ Here is a list of everyone that has directly contributed to the project.
 * Arthur Benemann - Main developer
 * Realbuxtehuder  - Main developer
 * Helibot - Serial comunication
+* ne0fhyk - Main developer
 
 ##### Graphics
 * Jared Reabow - Graphic assets
