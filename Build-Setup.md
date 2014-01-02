@@ -2,7 +2,7 @@ This is a quick guide of how to setup your environment to build an deploy DroidP
 
 Download Git: [Git download](http://git-scm.com/downloads). And install it.
 
-Now open Git GUI. Select Git clone, and type the following address: [https://github.com/arthurbenemann/droidplanner.git](https://github.com/arthurbenemann/droidplanner.git)
+Now open Git GUI. Select Git clone, and type the following address: [https://github.com/DroidPlanner/droidplanner.git](https://github.com/DroidPlanner/droidplanner.git)
 On the target directory type a folder on your PC (type in a new folder, that the git will generate).
 [[/Images/setupGit1.png]]
 
