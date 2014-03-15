@@ -12,6 +12,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
 * Asus TF300T and TF300TG
+* Asus TF101 (original transformer tab)
 * Galaxy Note 10.1 With RFD900
 * Samsung Galaxy Note 2
 * Samsung Galaxy Note 3 with xBee 2.4GHz
@@ -28,6 +29,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Asus Memo Pad 7 - OTG cable with power needed and rooted kernal with USB Host Diagnostics app
 * Asus Fonepad 7 (ME372CG)
 * iview 754TPCII - comes with OTG cable. Works out of the box.
+* hisense sero 7 Pro - needs rooted kernal
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
