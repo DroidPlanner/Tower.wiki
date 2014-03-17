@@ -1,2 +1,0 @@
-GCP means Ground Control Point.  It's used when you are doing a survey mission on the field. To help with the placement of ground targets for georeferrencing. You make a sketch on Google Earth of the points you want to drop the GCPs. And on the field you can open the KMZ file to help locate yourself, and to plan which GCP to drop next (and where to recover them after the flight as well).
-![](http://s14.postimg.org/9mnwh3tf5/device_2013_07_15_184153.png)
