@@ -31,6 +31,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Asus Fonepad 7 (ME372CG)
 * iview 754TPCII - comes with OTG cable. Works out of the box.
 * hisense sero 7 Pro - needs rooted kernal
+* chinese V30 VIA WM8880 1.5GHz 7 inch Tablet PC Android 4.2 Dual Core Capacitive Touch Screen 800*480 512MB/4GB . Full size usb host port, work great out of the box. 
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
