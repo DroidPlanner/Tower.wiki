@@ -19,11 +19,13 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Tab 2 7.0 (GT-P3113)
 * Samsung Galaxy Tab 3 8.0 T310 - micro USB, needs adapter
 * Samsung Galaxy Tab 10.1 (GT-P7500)
+* Samsung Galaxy Note 10.1 (2014 edition)(SM-P601)
 * Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy Nexus
 * Xperia Z
 * Xperia Z1
+* Xperia Ultra (C6802)
 * A13 tablet (cheapes at deal extreem) 
 * Acer Iconia A510
 * Acer Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
