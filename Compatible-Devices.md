@@ -6,7 +6,7 @@
 
 ## List of know compatible devices
 Here is a list of Android device know to have compatibility with DroidPlanner:
-
+* Dell Venue 7
 * Nexus 7 (2013) - This is our reference tablet
 * Google Nexus 7 (2012)
 * Tablet Genesis GT-7230
