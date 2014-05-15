@@ -11,7 +11,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Google Nexus 7 (2012)
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
-* Asus TF300T and TF300TG
+* Asus TF300T and TF300TG - I don't recommend the 300T as the GPS is truly lousy....BUT is does run droidplanner.
 * Asus TF101 (original transformer tab)
 * Galaxy Note 10.1 With RFD900
 * Samsung Galaxy Note 2
