@@ -5,6 +5,8 @@ First open a terminal window and run the following commands:
 sudo apt-get install eclipse git-gui gitk
 sudo apt-get update
 ```
+
+#### Andoroid SDK setup
 Open Eclipse, and go to the menu "Help>Install new software...". At the work with boxt type ```https://dl-ssl.google.com/android/eclipse/```, and select the "Developer Tools" checkbox. Advance though the next screens installing the Android SDK.
 ![](http://s16.postimg.org/epelpunud/Screenshot_from_2014_05_26_11_54_17.png)
 
@@ -18,3 +20,14 @@ Now you have the SDK installed, but it will complain that you need to install th
 * Google Repository
 
 ![](http://s4.postimg.org/77y9ya0il/Screenshot_from_2014_05_26_12_05_17.png)
+
+## Building the app
+If you haven't cloned (got a copy of) the project, go do it now: [Cloning the project](https://github.com/DroidPlanner/droidplanner/wiki/Build-Setup---GIT)
+
+With the source in your computer, import the project into eclipse by going to File>Import>Android> Existing Android Code into Workspace.
+![](https://github.com/DroidPlanner/droidplanner/wiki/Images/setupEclipse2.png)
+
+Now on the next screen browse to the root directory of the project, when selected the screen should look like the image bellow:
+![](http://s14.postimg.org/xintn52dt/Screenshot_from_2014_05_26_12_23_56.png)
+
+When hitting finish wait until eclipse finishes building the project automatically, and it should show up without errors.
