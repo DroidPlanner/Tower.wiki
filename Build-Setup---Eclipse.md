@@ -1,4 +1,4 @@
-### Eclipse/Ubuntu setup
+## Eclipse Environment setup
 First open a terminal window and run the following commands:
 ```
 # Install dev tools
