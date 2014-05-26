@@ -4,12 +4,6 @@ First open a terminal window and run the following commands:
 # Install dev tools
 sudo apt-get install eclipse git-gui gitk
 sudo apt-get update
- 
-# Download Droidplanner project
-mkdir projects
-cd projects/
-git clone https://github.com/DroidPlanner/droidplanner.git
-cd
 ```
 Open Eclipse, and go to the menu "Help>Install new software...". At the work with boxt type ```https://dl-ssl.google.com/android/eclipse/```, and select the "Developer Tools" checkbox. Advance though the next screens installing the Android SDK.
 ![](http://s16.postimg.org/epelpunud/Screenshot_from_2014_05_26_11_54_17.png)
