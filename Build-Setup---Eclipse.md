@@ -31,3 +31,11 @@ Now on the next screen browse to the root directory of the project, when selecte
 ![](http://s14.postimg.org/xintn52dt/Screenshot_from_2014_05_26_12_23_56.png)
 
 When hitting finish wait until eclipse finishes building the project automatically, and it should show up without errors.
+
+## Running the App
+Now let's just run the app on your device:
+![](https://github.com/DroidPlanner/droidplanner/wiki/Images/setupEclipse4.png)
+![](https://github.com/DroidPlanner/droidplanner/wiki/Images/setupEclipse5.png)
+
+If you have a android device connected to your PC via usb cable (or through adb over wifi) it should show up in the next screen. If so just select it and hit ok.
+![](https://github.com/DroidPlanner/droidplanner/wiki/Images/setupEclipse6.png)
