@@ -1,3 +1,6 @@
+GitHub has a great guide at https://guides.github.com/introduction/flow/ about this topic, and it shows the structure we use in this project. The text bellow is a old explanation, which gets into a little more detail.
+
+***
 This is a copy and paste of a talk I had with other developer that I thought others would benefit. It's better if you go trought [this guide](https://github.com/arthurbenemann/droidplanner/wiki/Build-Setup) first.
 
 Let me show you how you can add a modification to the main program, ussing git/github to do the hard work of doing the version/merge stuff:
