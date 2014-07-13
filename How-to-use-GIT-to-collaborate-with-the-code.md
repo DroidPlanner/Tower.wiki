@@ -1,4 +1,14 @@
-GitHub has a great guide at https://guides.github.com/introduction/flow/ about this topic, and it shows the structure we use in this project. The text bellow is a old explanation, which gets into a little more detail.
+Our ideal branching model is https://guides.github.com/introduction/flow/. 
+
+Right now we are using a different model shown below, but we still hope to change it in the future.
+
+- master - Code in which we are working at the moment. Always start development from this branch, if not you may find problems merging your changes back into the main code in the future.
+
+- beta - The beta releases that go public, if you are subscribed as a beta user. Some stuff from master is hidden/removed from these releases, mostly because they are not ready for users ( check the ReleaseNotes file)
+
+- release - Public releases that go to Google Play. These have even less stuff available, since we only want well tested stuff in here
+
+The text bellow is a old explanation, which gets into a little more detail.
 
 ***
 This is a copy and paste of a talk I had with other developer that I thought others would benefit. It's better if you go trought [this guide](https://github.com/arthurbenemann/droidplanner/wiki/Build-Setup) first.
@@ -31,4 +41,3 @@ Select edit copy and paste your own implementation, i should receive automatical
 
 
 If you are a programmer, or want to adventure in this world (you probably are looking at your results), you should really consider investing some time into GIT. 
-
