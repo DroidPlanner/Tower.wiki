@@ -35,6 +35,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * hisense sero 7 Pro - needs rooted kernal
 * chinese V30 VIA WM8880 1.5GHz 7 inch Tablet PC Android 4.2 Dual Core Capacitive Touch Screen 800*480 512MB/4GB . Full size usb host port, work great out of the box. 
 * Huawei MedaiPad 7 via OTG cable. NOT rooted, Works perfectly.
+* kobo Arc 10HD - works out of the box with 3DR usb cable
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
