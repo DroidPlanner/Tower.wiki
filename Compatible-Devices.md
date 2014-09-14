@@ -37,7 +37,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * chinese V30 VIA WM8880 1.5GHz 7 inch Tablet PC Android 4.2 Dual Core Capacitive Touch Screen 800*480 512MB/4GB . Full size usb host port, work great out of the box. 
 * Huawei MedaiPad 7 via OTG cable. NOT rooted, Works perfectly.
 * kobo Arc 10HD - works out of the box with 3DR usb cable
-* Lenovo A8-50 A5500 need OTG cable for 3dr telemetry to work, the blue connection goes toward the tablet
+* Lenovo A8-50 A5500 $139 on Amazon, you will need OTG cable from 3dr for telemetry to work, the blue connection goes toward the tablet
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
