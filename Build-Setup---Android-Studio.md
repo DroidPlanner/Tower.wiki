@@ -3,19 +3,6 @@ Droidplanner is configured to use Android Studio, so you'll need to [download An
 
 Once Android Studio is installed and running, choose Import Project and navigate to your local ```droidplanner``` folder. Choose the ```build.gradle``` file and Android Studio should import and open the project.
 
-### Configure Android Studio
-Droidplanner requires Google Play Services for displaying and using Google Maps.
-
-In Android Studio, choose Tools > Android > SDK Manager
-
-In the SDK Manager window, make sure the following selections are made:
-- Android Support Repository
-- Android Support Library
-- Google Play Services
-- Google Repository
-
-![](http://f.cl.ly/items/3J1M1F082a1I211N1A10/Screen%20Shot%202014-03-09%20at%201.08.44%20PM.png)
-
 ## Building the app
 You should now be ready to build and run the app on your test device.
 
