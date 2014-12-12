@@ -7,10 +7,10 @@ sudo apt-get update
 ```
 
 #### Andoroid SDK setup
-Open Eclipse, and go to the menu "Help>Install new software...". At the work with boxt type ```https://dl-ssl.google.com/android/eclipse/```, and select the "Developer Tools" checkbox. Advance though the next screens installing the Android SDK.
+Open Eclipse, and go to the menu "Help>Install new software...". In the work with box type ```https://dl-ssl.google.com/android/eclipse/```, and select the "Developer Tools" checkbox. Advance though the next screens installing the Android SDK.
 ![](http://s16.postimg.org/epelpunud/Screenshot_from_2014_05_26_11_54_17.png)
 
-Eclipse should restart with a warning message saying that you haven't setup the SDK, ignore that by clinking close. You should now have the "Welcome to Android Development" screen on which you should be able to just click next to download the required SDK files.
+Eclipse should restart with a warning message saying that you haven't setup the SDK, ignore that by clicking close. You should now have the "Welcome to Android Development" screen on which you should be able to just click next to download the required SDK files.
 ![](http://s8.postimg.org/o0ofpo1rp/Screenshot_from_2014_05_26_11_58_36.png)
 
 Now you have the SDK installed, but it will complain that you need to install the build tools component. Just hit "Open SDK Manager" so we can install the missing component and others required by DroidPlanner. Make sure the following selections are made:
@@ -27,7 +27,7 @@ If you haven't cloned (got a copy of) the project, go do it now: [Cloning the pr
 With the source in your computer, import the project into eclipse by going to File>Import>Android> Existing Android Code into Workspace.
 ![](https://github.com/DroidPlanner/droidplanner/wiki/Images/setupEclipse2.png)
 
-Now on the next screen browse to the root directory of the project, when selected the screen should look like the image bellow:
+Now on the next screen browse to the root directory of the project. When selected the screen should look like the image bellow:
 ![](http://s14.postimg.org/xintn52dt/Screenshot_from_2014_05_26_12_23_56.png)
 
 When hitting finish wait until eclipse finishes building the project automatically, and it should show up without errors.
