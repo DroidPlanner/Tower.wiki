@@ -43,6 +43,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Lenovo A8-50 A5500 $139 on Amazon, you will need OTG cable from 3dr for telemetry to work, the blue connection goes toward the tablet
 * Archos 80 Cobalt - need OTG cable and rooting.
 * RCA 7 Voyager - needs OTG cable. Make sure to update Google Play Services
+* LG G Pad Tablet
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
