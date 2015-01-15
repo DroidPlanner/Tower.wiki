@@ -44,6 +44,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Archos 80 Cobalt - need OTG cable and rooting.
 * RCA 7 Voyager - needs OTG cable. Make sure to update Google Play Services
 * LG G Pad Tablet (Verizon)
+* Nvidia Shield Portable
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
