@@ -39,7 +39,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Tab 3 8.0 T310 - micro USB, needs adapter
 * Samsung Galaxy Tab 10.1 (GT-P7500)
 * Samsung Galaxy Note 10.1 With RFD900
-* Samsung Galaxy Note 10.1 (2014 edition) (SM-P601)
+* Samsung Galaxy Note 10.1 (2014 edition) (SM-P601,SM-P605)
 * Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy tab S 10.5
