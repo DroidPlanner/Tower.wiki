@@ -23,7 +23,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Google Nexus 7 (2012)
 * Google Nexus 7 (2013)  *-* Reference tablet used by developers *-*
 * Hisense sero 7 Pro - needs rooted kernal
-* Huawei MedaiPad 7 via OTG cable. NOT rooted, Works perfectly.
+* Huawei MediaPad 7 via OTG cable. NOT rooted, Works perfectly.
 * Huawei Ascend G630 smartphone (original firmware) via bluetooth works perfectly.
 * iview 754TPCII - comes with OTG cable. Works out of the box.
 * kobo Arc 10HD - works out of the box with 3DR usb cable
