@@ -46,6 +46,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Nexus phone
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
+* Xperia T (LT30p)
 * Xperia Z
 * Xperia Z1
 * Xperia Z1 Compact
