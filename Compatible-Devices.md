@@ -25,6 +25,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Hisense sero 7 Pro - needs rooted kernal
 * Huawei MediaPad 7 via OTG cable. NOT rooted, Works perfectly.
 * Huawei Ascend G630 smartphone (original firmware) via bluetooth works perfectly.
+* HTC One M7 dual SIM
 * iview 754TPCII - comes with OTG cable. Works out of the box.
 * kobo Arc 10HD - works out of the box with 3DR usb cable
 * Lenovo A8-50 A5500: $139 on Amazon
