@@ -31,6 +31,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Lenovo A8-50 A5500: $139 on Amazon
 * LG G Pad Tablet (Verizon)
 * Motorola Droid Turbo (Verizon 2014) - works out of the box with 3DR USB cable
+* Motorola Xoom
 * MSI Primo 81
 * Nvidia Shield Portable
 * RCA 7 Voyager - needs OTG cable. Make sure to update Google Play Services
