@@ -23,6 +23,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Google Nexus 7 (2012)
 * Google Nexus 7 (2013)  *-* Reference tablet used by developers *-*
 * Hisense sero 7 Pro - needs rooted kernal
+* Hisense Sero 8 (runs out of the box) change GPS sensitivity to track better.
 * Huawei MediaPad 7 via OTG cable. NOT rooted, Works perfectly.
 * Huawei Ascend G630 smartphone (original firmware) via bluetooth works perfectly.
 * HTC One M7 dual SIM
