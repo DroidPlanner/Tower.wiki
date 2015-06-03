@@ -1,6 +1,6 @@
 DroidPlanner connects to the APM board on the drone via Wifi or USB.  Let's do a quick explanation of how to do that
 
-# USB
+# USB to telemetry
 To connect via USB you will need a USB On-the-Go cable and a 3DR telemetry module like the on in the following picture.
 * 3DR Radio USB "Ground" module
 
@@ -17,6 +17,16 @@ USB OTG cable
 (Thanks for user afernan for this picture)
 Here is a video explaining it:
 [http://vimeo.com/63518230](http://vimeo.com/63518230)
+
+# USB to the APM/Pixhawk without telemetry
+
+In case you want to directly connect your phone/tablet to the APM/Pixhawk via a USB, you need a USB On-the-Go cable and a USB to micro usb-cable. Connect the male USB end of the USB cable into the female USB end of the USB On-the-Go cable. Then connect the micro-USB end **of the USB On-the-Go cable** to your phone. The remaining micro-USB end goes to the APM/Pixhawk.
+
+The end result looks like this:
+
+![](http://i.imgur.com/cI5XS3B.jpg)
+
+Now you can connect via the Tower app.
 
 # Bluetooth
 The first step to connect via Bluetooth is to get a Bluetooth/serial module, here are some options:
