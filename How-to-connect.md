@@ -26,7 +26,7 @@ The end result looks like this:
 
 ![](http://i.imgur.com/cI5XS3B.jpg)
 
-Now you can connect via the Tower app after you set the connection type to "USB" in the settings. Also make sure your device supports USB On-the-Go.
+Now you can connect via the Tower app after you set the connection type to "USB" in the settings. Also make sure your phone or tablet supports USB On-the-Go.
 
 # Bluetooth
 The first step to connect via Bluetooth is to get a Bluetooth/serial module, here are some options:
