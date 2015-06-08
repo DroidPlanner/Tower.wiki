@@ -32,6 +32,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * kobo Arc 10HD - works out of the box with 3DR usb cable
 * Lenovo A8-50 A5500: $139 on Amazon
 * LG G Pad Tablet (Verizon)
+* LG G3 (at&t)
 * Motorola Droid Turbo (Verizon 2014) - works out of the box with 3DR USB cable
 * Motorola Xoom
 * MSI Primo 81
@@ -42,6 +43,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Note 3 with xBee 2.4GHz
 * Samsung Galaxy Tab 3 8.0 T310 - micro USB, needs adapter
 * Samsung Galaxy Tab 10.1 (GT-P7500)
+* Samsung Galaxy Note 8 (SGH-i467)
 * Samsung Galaxy Note 10.1 With RFD900
 * Samsung Galaxy Note 10.1 (2014 edition) (SM-P601,SM-P605)
 * Samsung Galaxy S3 - micro USB, needs adapter
