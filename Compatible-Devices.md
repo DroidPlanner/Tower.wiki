@@ -20,6 +20,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Chinese V30 VIA WM8880 1.5GHz 7 inch Tablet PC Android 4.2 Dual Core Capacitive Touch Screen 800*480 512MB/4GB . Full size usb host port, work great out of the box. 
 * Dell Venue 7
 * Dell Venue 8
+* Dragon Touch M8 8" tablet - Works out of the box.
 * Google Nexus 5
 * Google Nexus 7 (2012)
 * Google Nexus 7 (2013)  *-* Reference tablet used by developers *-*
