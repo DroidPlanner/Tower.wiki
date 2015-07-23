@@ -48,6 +48,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Samsung Galaxy Note 8 (SGH-i467)
 * Samsung Galaxy Note 10.1 With RFD900
 * Samsung Galaxy Note 10.1 (2014 edition) (SM-P601,SM-P605)
+* Samsung Galaxy S2
 * Samsung Galaxy S3 - micro USB, needs adapter
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy tab S 10.5
@@ -65,7 +66,6 @@ If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
 
 ## Compatible only with a TCP connection (without USB)
-* Samsung Galaxy S2 - maybe it work s via USB as well, because the one I tested had a problematic USB port
 * Samsung Galaxy S Advance (I9070), with XBee 2.4GHz & Bluetooth, NO USB support
 
 If you have a device that runs DroidPlanner please add it to the list.
