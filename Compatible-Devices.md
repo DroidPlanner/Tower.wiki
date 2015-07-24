@@ -35,6 +35,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * LG G Pad Tablet (Verizon)
 * LG G2 (T-Mobile)
 * LG G3 (at&t)
+* Memup SlidePad Elite 9716
 * Motorola Droid Turbo (Verizon 2014) - works out of the box with 3DR USB cable
 * Motorola Xoom
 * MSI Primo 81
