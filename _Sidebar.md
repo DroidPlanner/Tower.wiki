@@ -11,4 +11,3 @@
 **Developers**
 * [How to setup the IDE/code](https://github.com/Droidplanner/droidplanner/wiki/Build-Setup)
 * [How to use GIT](https://github.com/Droidplanner/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
-* [List of Developers](https://github.com/Droidplanner/droidplanner/wiki/Developers)
