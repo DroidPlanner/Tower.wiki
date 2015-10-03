@@ -14,4 +14,4 @@ Now choose 'Tower' in the Module dropdown and 'USB Device' under the Target Devi
 
 ![](http://f.cl.ly/items/0E2n3Z1s2s2z1k0w1Q3g/c2p74c0ohhfj.png)
 
-Save these settings, then connect your Android device via USB and choose Run > Debug. At this point the app should install and launch on your device. If you are having trouble, feel free to ping the developers on the [gitter channel](- [master](https://github.com/DroidPlanner/Tower/tree/master) - Production releases that are onto the Google Play store.).
+Save these settings, then connect your Android device via USB and choose Run > Debug. At this point the app should install and launch on your device. If you are having trouble, feel free to ping the developers on the [gitter channel](https://gitter.im/dronekit/dronekit-android).
