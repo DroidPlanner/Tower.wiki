@@ -5,7 +5,7 @@ Development is done on the [develop](https://github.com/DroidPlanner/Tower/tree/
 ##  Windows
 Download Git: [Git download](http://git-scm.com/downloads). And install it.
 
-Now open Git GUI. Select Git clone, and type the following address: [https://github.com/DroidPlanner/droidplanner.git](https://github.com/DroidPlanner/droidplanner.git)
+Now open Git GUI. Select Git clone, and type the following address: [https://github.com/DroidPlanner/Tower.git](https://github.com/DroidPlanner/Tower.git)
 
 On the target directory type a folder on your PC (type in a new folder, that the git will generate).
 [[/Images/setupGit1.png]]
