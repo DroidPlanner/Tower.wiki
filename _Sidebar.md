@@ -1,9 +1,8 @@
 **Quick Guide**
 * [Offline maps](https://github.com/Droidplanner/droidplanner/wiki/Offline-Maps)
-* [How to connect](https://github.com/Droidplanner/droidplanner/wiki/How-to-connect)
-* [Compatible devices](https://github.com/Droidplanner/droidplanner/wiki/Compatible-Devices)
-* [DroidPlanner forum](http://ardupilot.com/forum/viewforum.php?f=15)
+* [Tower g+ community](https://plus.google.com/communities/109484130178804610965/stream/10b8e94c-ed81-458c-9b2f-c71394c604af)
 * [Gitter](https://gitter.im/dronekit/dronekit-android)
+* [Tower forum](http://ardupilot.com/forum/viewforum.php?f=15)
 * [F.A.Q.](https://github.com/Droidplanner/droidplanner/wiki/FAQ)
 
 **Developers**
