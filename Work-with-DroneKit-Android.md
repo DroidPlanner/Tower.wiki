@@ -12,7 +12,7 @@ Assuming the developer has already fork and clone the Tower source code and succ
 
 ![](http://i.imgur.com/VjhsyRW.png)
 
-Modify the code if you have already figured out what you want (in other case, don't), and hit build. Now it will automatically generate an arr file in the directory "DroneKit-Android\ClientLib\build\outputs\aar". For example, "dronekit-android.2.5.21.aar"(the version number is programmically generated). That's the client lib dependency file Tower uses when it builds itself. In other words, whatever changes you made in Dronekit (especially client lib related changes). It should be reflected in that aar file.
+Modify the code if you have already figured out what you want (in other case, don't), and hit build. Now it will automatically generate an [aar](https://sites.google.com/a/android.com/tools/tech-docs/new-build-system/aar-format) file in the directory "DroneKit-Android\ClientLib\build\outputs\aar". For example, "dronekit-android.2.5.21.aar"(the version number is programmically generated). That's the client lib dependency file Tower uses when it builds itself. In other words, whatever changes you made in Dronekit (especially client lib related changes). It should be reflected in that aar file.
 
 ![](http://i.imgur.com/g0wOujd.png)
 
