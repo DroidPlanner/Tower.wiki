@@ -1,5 +1,5 @@
 **Tower Features**
-* [Tower Widgets]()
+* [Tower Widgets](https://github.com/DroidPlanner/Tower/wiki/Tower-Widgets)
 * [Offline maps](https://github.com/Droidplanner/droidplanner/wiki/Offline-Maps)
 
 **Community**
