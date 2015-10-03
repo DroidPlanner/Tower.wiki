@@ -1,14 +1,10 @@
-Our ideal branching model is https://guides.github.com/introduction/flow/. 
+Our branching model is based off the [nvie branching model](http://nvie.com/posts/a-successful-git-branching-model/). 
 
-Right now we are using a different model shown below, but we still hope to change it in the future.
+- [develop](https://github.com/DroidPlanner/Tower/tree/develop) - Code in which we are working at the moment. Always start development from this branch, if not you may find problems merging your changes back into the main code in the future. 
 
-- master - Code in which we are working at the moment. Always start development from this branch, if not you may find problems merging your changes back into the main code in the future.
+- release-x.y.z - Code from the `develop` branch that's being evaluated / tested (via beta releases) for production release.
 
-- beta - The beta releases that go public, if you are subscribed as a beta user. Some stuff from master is hidden/removed from these releases, mostly because they are not ready for users ( check the ReleaseNotes file)
-
-- release - Public releases that go to Google Play. These have even less stuff available, since we only want well tested stuff in here
-
-The text bellow is a old explanation, which gets into a little more detail.
+- [master](https://github.com/DroidPlanner/Tower/tree/master) - Production releases that are onto the Google Play store.
 
 ***
 This is a copy and paste of a talk I had with other developer that I thought others would benefit. It's better if you go trought [this guide](https://github.com/arthurbenemann/droidplanner/wiki/Build-Setup) first.
