@@ -6,7 +6,6 @@
 * [F.A.Q.](https://github.com/Droidplanner/droidplanner/wiki/FAQ)
 
 **Extra**
-* [Record Me](https://github.com/Droidplanner/droidplanner/wiki/Record-Me)
 * [Offline maps](https://github.com/Droidplanner/droidplanner/wiki/Offline-Maps)
 
 **Developers**
