@@ -3,7 +3,7 @@ This is a quick guide of how to setup your environment to build an deploy DroidP
 * Install the development environment (IDE + Android SDK). By default the project is built with [Android Studio](https://github.com/DroidPlanner/droidplanner/wiki/Build-Setup---Android-Studio) running with Java 1.7+.
 * Setup [Google Maps](https://github.com/DroidPlanner/droidplanner/wiki/Build-Setup---Google-Maps) API.
 
-If you are having trouble, email the droidplanner dev mailing list.
+If you are having trouble, feel free to ping the developers on [gitter](https://gitter.im/dronekit/dronekit-android).
 
 
 
