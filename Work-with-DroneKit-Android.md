@@ -16,5 +16,8 @@ Modify the code if you have already figured out what you want (in other case, do
 
 ![](http://i.imgur.com/g0wOujd.png)
 
+Now hit "run" button in Android-Studio (with your Android device connected), will install the customer built 3DR service to your device. See below an example of customer built 3DR service app that calculate GCS's attitude in real time. 
+![](http://i.imgur.com/or09zjx.png) 
+
 # Link it in Tower Development
 Now open Tower in Android Studio ([https://github.com/DroidPlanner/Tower/wiki/Build-Setup](tutorial)). We need to tell gradle, the build system of Android Studio, not to download DroneKit from existing online repo, but instead, use our local customer build. 
