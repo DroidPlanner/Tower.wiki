@@ -1,5 +1,5 @@
 ###Making Google Maps work
-You should now have Droidplanner running on your development phone, but you'll notice that the map tiles aren't loading, and you'll see an error in Android Studio. To see the maps on your development device, you'll need to generate your own Google Maps API key via the Google API console (or Google Cloud console). The package name for Droidplanner is 'org.droidplanner' as listed in the AndroidManifest.xml file.
+You should now have Tower running on your development phone, but you'll notice that the map tiles aren't loading, and you'll see an error in Android Studio. To see the maps on your development device, you'll need to generate your own Google Maps API key via the Google API console (or Google Cloud console). The package name for Tower is 'org.droidplanner.android' as listed in the AndroidManifest.xml file.
 
 Please follow [Installing The Google Maps Android V2 API](https://developers.google.com/maps/documentation/android/start#installing_the_google_maps_android_v2_api)
 
