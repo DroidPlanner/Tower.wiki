@@ -1,3 +1,5 @@
+**Tower v3.2.0** introduces a better flow for offline map support.
+
 **Prerequisite**: In order to use this feature, a valid [mapbox account](https://www.mapbox.com/) is required!
 
 #### Offline Map Setup
