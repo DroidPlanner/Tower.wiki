@@ -30,6 +30,6 @@ Then we need to tell gradle and maven to search local DroneKit build. In the And
 
 ![](http://i.imgur.com/9WOM5Ci.png)
 
-Save everything and in Android-Studio, click "tools->Android->Sync Android with Gradle Files". It will automatically search all dependency libs (including our local DroneKit build) and link it in our codes. Now try to play around your Tower code, and call some functions in your Dronekit lib (for example, the "drone" and "controlTower" class in "FlightActivity"). Below is an example that the modified Tower that fetch GCS attitude data from 3DR service app and display them in GUI.
+Save everything and in Android-Studio, click "tools->Android->Sync Android with Gradle Files". It will automatically search all dependency libs (including our local DroneKit build) and link it in our codes. Now try to play around your Tower code, and call some functions in your Dronekit lib (for example, the "drone" and "controlTower" class in "FlightActivity"). Below is an example of a modified Tower that fetches GCS attitude data from 3DR service app and display them in GUI.
 
 ![](http://i.imgur.com/sRSSDWh.png)
