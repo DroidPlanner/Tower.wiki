@@ -25,3 +25,11 @@ Now open Tower in Android Studio ([https://github.com/DroidPlanner/Tower/wiki/Bu
 First, in the root directory of Tower, find "build.gradle" file and open it. In the "allprojects" definition, in the "repositories" entry, add one attribute called "flatDir" and put in the path to the directory "DroneKit-Android\ClientLib\build\outputs\aar" where the DroneKit aar file is. See below for details.
 
 ![Add flatDir to build.gradle](http://i.imgur.com/qLdqmE5.png)
+
+Then we need to tell gradle and maven to search local DroneKit build. In the Android folder, find the "build.gradle" (different from the previous one), and open it. Find the entry "compile 'com.o3dr.android:dronekit-android:2.3.xx'" and delete the whole entry. Instead, add "compile(name:'dronekit-android.2.5.21', ext:'aar')" in the line below. See below for details.
+
+![](http://i.imgur.com/9WOM5Ci.png)
+
+Save everything and in Android-Studio, click "tools->Android->Sync Android with Gradle Files". It will automatically search all dependency libs (including our local DroneKit build) and link it in our codes. Now try to play around your Tower code, and call some functions in your Dronekit lib (for example, the "drone" and "controlTower" class in "FlightActivity"). Below is an example that the modified Tower that fetch GCS attitude data from 3DR service app and display them in GUI.
+
+![](http://i.imgur.com/sRSSDWh.png)
