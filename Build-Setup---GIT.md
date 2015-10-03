@@ -18,22 +18,22 @@ sudo apt-get install git-gui gitk
 sudo apt-get update
  
 # Download DroidPlanner project
-git clone https://github.com/DroidPlanner/droidplanner.git
+git clone https://github.com/DroidPlanner/Tower.git
 ```
 
 #### Advanced (with Fork)
-Fork the DroidPlanner project:
+Fork the Tower project:
 
 Then, in your terminal app:
 ```
-$ git clone git@github.com:<YOUR_GITHUB_USERNAME>/droidplanner.git droidplanner
-$ cd droidplanner
+$ git clone git@github.com:<YOUR_GITHUB_USERNAME>/Tower.git tower
+$ cd tower
 ```
 Occasionally you'll want to update your local fork with the upstream changes. To do this you'll need to add the main repository as a remote, then fetch and merge the changes into your local fork.
 
 ```
-# From your local droidplanner folder (You only need to do this the first time):
-$ git remote add upstream https://github.com/DroidPlanner/droidplanner.git
+# From your local tower folder (You only need to do this the first time):
+$ git remote add upstream https://github.com/DroidPlanner/Tower.git
 ```
 Then, each time you want to update your fork:
 ```
