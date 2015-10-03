@@ -20,4 +20,8 @@ Now hit "run" button in Android-Studio (with your Android device connected), wil
 ![](http://i.imgur.com/or09zjx.png) 
 
 # Link it in Tower Development
-Now open Tower in Android Studio ([https://github.com/DroidPlanner/Tower/wiki/Build-Setup](tutorial)). We need to tell gradle, the build system of Android Studio, not to download DroneKit from existing online repo, but instead, use our local customer build. 
+Now open Tower in Android Studio ([https://github.com/DroidPlanner/Tower/wiki/Build-Setup](tutorial)). We need to tell gradle (the build system of Android Studio) and maven (the package management system), not to download DroneKit from existing online repo, but instead, use our local customer build. 
+
+First, in the root directory of Tower, find "build.gradle" file and open it. In the "allprojects" definition, in the "repositories" entry, add one attribute called "flatDir" and put in the path to the directory "DroneKit-Android\ClientLib\build\outputs\aar" where the DroneKit aar file is. See below for details.
+
+![Add flatDir to build.gradle](http://i.imgur.com/qLdqmE5.png)
