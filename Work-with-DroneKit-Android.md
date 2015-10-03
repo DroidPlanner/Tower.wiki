@@ -10,6 +10,6 @@ In this way, function calls are implicitly buried all over the code. It would be
 # Build DroneKit-Android
 Assuming the developer has already fork and clone the Tower source code and successfully build it in Android, if not, please refer to [this tutorial](https://github.com/DroidPlanner/Tower/wiki/Build-Setup). Then the developer needs to fork and clone the [DroneKit-Android Repo](https://github.com/dronekit/dronekit-android) and import it into Android Studio (please make sure you import the root directory, Android Studio will automatically recognize all the sub-apps inside), as shown below
 
-![](http://imgur.com/VjhsyRW)
+![](http://i.imgur.com/VjhsyRW.png)
 
 Modify the code if you have already figured out what you want (in other case, don't), and hit build. Now it will automatically generate an arr file in the directory "DroneKit-Android\ClientLib\build\outputs\aar". That's the client lib dependency file Tower uses when it builds itself. In other words, whatever changes you made in Dronekit (especially drone   
