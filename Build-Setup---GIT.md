@@ -1,6 +1,6 @@
 You may want to fork the Tower project into your own github account. This will allow you to make changes and commit back to your local fork while developing and testing. Once your changes are complete, you can then submit a pull request to the main project. 
 
-Development is done on the master branch, and releases are tagged from master. Substantial features are developed in branches and merged into master once complete and tested. [Here is a more extensive guide on how to use git in this project.](https://github.com/Droidplanner/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
+Development is done on the [develop](https://github.com/DroidPlanner/Tower/tree/develop) branch, while [master](https://github.com/DroidPlanner/Tower/tree/master) holds the latest production ready release. Substantial features are developed in branches and merged into master once complete and tested. [Here is a more extensive guide on how to use git in this project.](https://github.com/Droidplanner/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
 
 ##  Windows
 Download Git: [Git download](http://git-scm.com/downloads). And install it.
