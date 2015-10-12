@@ -1,10 +1,25 @@
 **Tower v3.2.0** introduces a better flow for offline map support.
 
-**Prerequisite**: In order to use this feature, a valid [mapbox account](https://www.mapbox.com/) is required!
+#### Prerequisites:
+ In order to use this feature, a valid [mapbox account](https://www.mapbox.com/) is required!
+
+Sign in to your [mapbox account](https://www.mapbox.com/), and click on the [projects](https://www.mapbox.com/projects/) section.
+
+![Mapbox Projects](https://cloud.githubusercontent.com/assets/914968/10420676/f3c751b2-704d-11e5-94a2-88e782d7ec8c.png)
+
+In the projects screen, make sure to note down your **mapbox access token** and **mapbox id**. You'll need them later. 
+If you don't have a project already created, click on the **new project** button to generate one.
+
+![Mapbox Projects screen](https://cloud.githubusercontent.com/assets/914968/10420677/f3ca6ab4-704d-11e5-85c4-e6551dfc2323.png)
+
+Click on your map project, and select the _style_ tab in order to update your map preferences.
+
+![Map project styles](https://cloud.githubusercontent.com/assets/914968/10420678/f3cca73e-704d-11e5-8394-50ffd9eebfbe.png)
+
 
 #### Offline Map Setup
 
-- Navigate to `Settings` -> `User Interface`:
+- Open the **Tower app** and navigate to `Settings` -> `User Interface`:
 ![tower_settings_user_interface](https://cloud.githubusercontent.com/assets/914968/10264723/4a9206d0-69c9-11e5-91c3-186159fe29e9.png)
 
 
