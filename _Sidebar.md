@@ -1,5 +1,6 @@
 **Tower Features**
 * [Tower Widgets](https://github.com/DroidPlanner/Tower/wiki/Tower-Widgets)
+  * [Custom video stream](https://github.com/DroidPlanner/Tower/wiki/Custom-video-stream)
 * [Offline maps](https://github.com/Droidplanner/droidplanner/wiki/Offline-Maps)
 
 **Community**
