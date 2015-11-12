@@ -30,6 +30,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Huawei Ascend G630 smartphone (original firmware) via bluetooth works perfectly.
 * HTC One M7 dual SIM
 * iview 754TPCII - comes with OTG cable. Works out of the box.
+* iVIEW 797TPC - comes with OTG cable. Works out of the box.
 * kobo Arc 10HD - works out of the box with 3DR usb cable
 * Lenovo A8-50 A5500: $139 on Amazon
 * LG G Pad Tablet (Verizon)
