@@ -3,10 +3,10 @@ Starting with **Tower v3.2.1 beta 3**, you can use a UVC device to pipe a video 
 
 #### Notes: 
 This feature has been successfully tested with:<br>
- * [`Nexus 7`](https://www.asus.com/Tablets/Nexus_7/) running on an Android Kit Kat/Lollipop/Marshmallow.<br>
- * [`Moto G 2nd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat/Lollipop/Marshmallow.<br>
- * [`Moto G 3rd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat/Lollipop/Marshmallow.<br>
- * [`Azus Zenfone 5`](https://www.asus.com/Phone/ZenFone_5_A501CG/) running on an Android Kit Kat/Lollipop.<br>
+ * [`Nexus 7`](https://www.asus.com/Tablets/Nexus_7/) running on an Android Kit Kat /Lollipop / Marshmallow.<br>
+ * [`Moto G 2nd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat / Lollipop/Marshmallow.<br>
+ * [`Moto G 3rd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat / Lollipop/Marshmallow.<br>
+ * [`Azus Zenfone 5`](https://www.asus.com/Phone/ZenFone_5_A501CG/) running on an Android Kit Kat / Lollipop.<br>
 
 #### Tower Guide
 - Navigate to `Settings` -> `User Interface`
