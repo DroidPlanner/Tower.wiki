@@ -7,6 +7,11 @@ This feature has been successfully tested with:<br>
  * [`Moto G 2nd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat / Lollipop/Marshmallow.<br>
  * [`Moto G 3rd Gen`](http://www.motorola.com/us/products/moto-g/) running on an Android Kit Kat / Lollipop/Marshmallow.<br>
  * [`Azus Zenfone 5`](https://www.asus.com/Phone/ZenFone_5_A501CG/) running on an Android Kit Kat / Lollipop.<br>
+ * [`UVC Device`](http://www.ideasonboard.org/uvc/)
+
+![uvc_device01](https://cloud.githubusercontent.com/assets/11425400/14295176/eb3b3cb0-fb4a-11e5-9e1c-fc95f895539c.jpg)
+![uvc_device02](https://cloud.githubusercontent.com/assets/11425400/14295638/d0a7b49e-fb4c-11e5-940c-98d0c620f7dc.png)
+![uvc_device03](https://cloud.githubusercontent.com/assets/11425400/14295637/d071ace6-fb4c-11e5-83a5-9be4d6183072.png)
 
 #### Tower Guide
 - Navigate to `Settings` -> `User Interface`
