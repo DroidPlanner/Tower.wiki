@@ -18,5 +18,5 @@ This feature has been successfully tested with:<br>
 - Select **UVC Video** and Deselect **Solo Video**
 ![widgets_list_screen](https://cloud.githubusercontent.com/assets/11425400/14293895/ecfe2b4e-fb44-11e5-974f-a6961a42255e.png)
 
-- Go back to the flight screen. If configured correctly, the video widget will start displaying the custom video stream!
+- Go back to the flight screen. If configured correctly, the video widget will start displaying the video stream from UVC device!
 ![video_stream_example](https://cloud.githubusercontent.com/assets/11425400/14293907/fb492852-fb44-11e5-9111-066c24038c8e.png)
