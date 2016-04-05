@@ -1,0 +1,1 @@
+Starting with **Tower v3.2.1 beta 3**, you can use a UVC device to pipe a video stream to the [Tower video widget](https://github.com/DroidPlanner/Tower/wiki/Tower-Widgets).
