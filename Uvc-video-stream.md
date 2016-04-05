@@ -12,7 +12,7 @@ This feature has been successfully tested with [`Nexus 7`](https://www.asus.com/
 ![widgets_preference](https://cloud.githubusercontent.com/assets/914968/10593080/78d8c930-7675-11e5-9de8-02cacdf30125.png)
 
 - Select **UVC Video** and Deselect **Solo Video**
-![widgets_list_screen](https://cloud.githubusercontent.com/assets/914968/10593076/78d5b1fa-7675-11e5-8dfc-7d5e3adb22bf.png)
+![widgets_list_screen](https://cloud.githubusercontent.com/assets/11425400/14293895/ecfe2b4e-fb44-11e5-974f-a6961a42255e.png)
 
 - Go back to the flight screen. If configured correctly, the video widget will start displaying the custom video stream!
-![video_stream_example](https://cloud.githubusercontent.com/assets/914968/10593079/78d60d62-7675-11e5-8437-5d57dcc9e182.png)
+![video_stream_example](https://cloud.githubusercontent.com/assets/11425400/14293907/fb492852-fb44-11e5-9111-066c24038c8e.png)
