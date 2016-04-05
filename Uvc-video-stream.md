@@ -11,11 +11,8 @@ This feature has been successfully tested with [`Nexus 7`](https://www.asus.com/
 - Click on `Widgets Preferences`
 ![widgets_preference](https://cloud.githubusercontent.com/assets/914968/10593080/78d8c930-7675-11e5-9de8-02cacdf30125.png)
 
-- Enable the **Video widget** and click on the **gear icon**
+- Select **UVC Video**
 ![widgets_list_screen](https://cloud.githubusercontent.com/assets/914968/10593076/78d5b1fa-7675-11e5-8dfc-7d5e3adb22bf.png)
-
-- In the video widget preference screen, select **UVC Video**
-![uvc_video_stream_preferences](https://cloud.githubusercontent.com/assets/914968/10593078/78d5df36-7675-11e5-9091-14504f3bd952.png)
 
 - Go back to the flight screen. If configured correctly, the video widget will start displaying the custom video stream!
 ![video_stream_example](https://cloud.githubusercontent.com/assets/914968/10593079/78d60d62-7675-11e5-8437-5d57dcc9e182.png)
