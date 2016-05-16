@@ -1,4 +1,4 @@
-Starting with **Tower v3.2.1 beta 1**, you can pipe a custom video stream to the [Tower video widget](https://github.com/DroidPlanner/Tower/wiki/Tower-Widgets).
+Starting with **Tower v3.2.1**, you can pipe a custom video stream to the [Tower video widget](https://github.com/DroidPlanner/Tower/wiki/Tower-Widgets).
 
 
 #### Notes: 
