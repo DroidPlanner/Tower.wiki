@@ -8,7 +8,7 @@ Welcome to the DroidPlanner wiki!
 
 **Community**
 * [Tower g+ community](https://plus.google.com/communities/109484130178804610965/stream/10b8e94c-ed81-458c-9b2f-c71394c604af)
-* [Tower forum](http://ardupilot.com/forum/viewforum.php?f=15)
+* [Tower forum](http://discuss.ardupilot.org/c/ground-control-software/tower)
 
 **Developers**
 * [Gitter room](https://gitter.im/dronekit/dronekit-android)
