@@ -32,9 +32,9 @@ This feature has been successfully tested with:<br>
 
 
 #### Where to buy
-* [`UVC device Aliexpress #1`](http://www.aliexpress.com/item/USB2-0-Video-Capture-Card-composite-4-Channel-Usb-CCTV-Window-Linux-MAC-New-Arrival-captura/32606268802.html?spm=2114.30010308.3.1.ZST5oS&ws_ab_test=searchweb201556_8,searchweb201602_3_10017_10034_10021_507_10022_10032_10020_10009_10008_10018_10019,searchweb201603_2&btsid=27c7153c-dbe9-44a7-a76b-025a6c025c58)
+* [`UVC device Aliexpress #1`](http://www.aliexpress.com/item/2016-USB2-0-Video-Capture-Card-composite-4-Channel-Usb-CCTV-Window-Linux-New-Arrival-captura/32656459858.html?spm=2114.01010208.3.1.DJwFOf&ws_ab_test=searchweb201556_7,searchweb201602_5_10057_10056_10055_10037_301_10033_10059_10058_10032_10017_10060_10061_414_10062_413,searchweb201603_2&btsid=c79c224c-7c00-4ed9-b8f2-40d7ac6ba302)
 
-* [`UVC device Aliexpress #2`](http://www.aliexpress.com/item/2016-new-uvc-capture-cardtv-card-capture-linux-no-driver-required-for-any-analog-video-audio/32605374561.html?spm=2114.10010108.1000014.1.Bukh61)
+* [`UVC device Aliexpress #2`](http://www.aliexpress.com/item/USB-2-0-VIDEO-TV-TUNER-DVD-AUDIO-CAPTURE-CARD-CONVERTER-ADAPTER-WIND-7-8-XP/32628402958.html?spm=2114.10010108.1000014.1.SKY3w4&scm=1007.13338.33346.0&pvid=8943a189-a6fb-415b-a70d-e417c164614e&tpp=1)
 
 * [`UVC device Aliexpress #3`](http://www.aliexpress.com/item/2015-new-UVC-RCA-Video-to-USB-2-0-no-driver-required-for-DVD-VHS-Hi8/32435048060.html?spm=2114.10010108.1000014.7.Bukh61)
 
