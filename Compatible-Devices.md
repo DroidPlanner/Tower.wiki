@@ -16,6 +16,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Asus Fonepad 7 (ME372CG)
 * Asus TF300T and TF300TG - I don't recommend the 300T as the GPS is truly lousy....BUT it does run Droidplanner
 * Asus TF101 (original transformer tab)
+* Asus Zonefone 5
 * Blaupunkt Polaris 803 (3G)
 * Chinese V30 VIA WM8880 1.5GHz 7 inch Tablet PC Android 4.2 Dual Core Capacitive Touch Screen 800*480 512MB/4GB . Full size usb host port, work great out of the box. 
 * Dell Venue 7
@@ -38,6 +39,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * LG G3 (at&t)
 * Memup SlidePad Elite 9716
 * Motorola Droid Turbo (Verizon 2014) - works out of the box with 3DR USB cable
+* Motorola Moto G
 * Motorola Moto Maxx
 * Motorola Xoom
 * MSI Primo 81
@@ -61,6 +63,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Tablet Genesis GT-7230
 * Tesco Hudl 2
 * T-pad tablet IS701/IS709C
+* Xiaomi Redmi Note 3 Pro
 * Xperia T (LT30p)
 * Xperia Z
 * Xperia Z1
