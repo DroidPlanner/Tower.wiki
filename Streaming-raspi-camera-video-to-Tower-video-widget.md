@@ -23,7 +23,7 @@ _$ raspivid -n -t 0 -w 640 -h 360 -fps 24 -b 6000000 -o - | gst-launch-1.0 -e -v
 You should configure the address and port of the host. The address is the client(an android tablet)'s IP address. You can change the port number. You can change the resolution of the video using the _-w: wide_ and _-h: height_ arguments. There are many additional parameters to control the video format.
 
 #### 4. Show video on Tower widget
-Please follow the instruction [here](https://github.com/Grimmster/GroundScan-develop/wiki/Custom-video-stream).
+Please follow the instruction [here](https://github.com/DroidPlanner/Tower/wiki/Custom-video-stream).
 You need to set the port number as same as the one specified above.
 You only have video while connecting to your pixhawk. 
 Now you can watch a flight data and video footage on a same screen!
