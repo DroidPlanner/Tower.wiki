@@ -1,4 +1,4 @@
-# Streaming raspi camera video to GroundScan video widget
+# Streaming raspi camera video to Tower video widget
 **Note:** This wiki entry was adapted from the blog post of [Kaizu](http://diydrones.com/profile/Kaiser) on [DiyDrones](http://diydrones.com/).
 The original post can be found [here](http://diydrones.com/profiles/blogs/streaming-raspi-camera-video-to-tower-video-widget?commentId=705844%3AComment%3A2259447&xg_source=msg_com_blogpost).
 
