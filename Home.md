@@ -14,7 +14,7 @@ Welcome to the DroidPlanner wiki!
 **Developers**
 * [Gitter room](https://gitter.im/dronekit/dronekit-android)
 * [How to setup the IDE/code](https://github.com/Droidplanner/droidplanner/wiki/Build-Setup)
-* [How to work with DroneKit-Anroid](https://github.com/DroidPlanner/Tower/wiki/Work-with-DroneKit-Android)
+* [How to work with DroneKit-Android](https://github.com/DroidPlanner/Tower/wiki/Work-with-DroneKit-Android)
 * [How to use GIT](https://github.com/Droidplanner/droidplanner/wiki/How-to-use-GIT-to-collaborate-with-the-code)
 
 
