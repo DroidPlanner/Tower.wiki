@@ -23,6 +23,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Dell Venue 8
 * Dragon Touch M8 8" tablet - Works out of the box.
 * Google Nexus 5
+* Google Nexus 6
 * Google Nexus 7 (2012)
 * Google Nexus 7 (2013)  *-* Reference tablet used by developers *-*
 * Hisense sero 7 Pro - needs rooted kernal
