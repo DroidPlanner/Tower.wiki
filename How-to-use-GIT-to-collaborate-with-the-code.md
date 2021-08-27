@@ -6,4 +6,4 @@ Our branching model is based off the [nvie branching model](http://nvie.com/post
 
 - [master](https://github.com/DroidPlanner/Tower/tree/master) - Production releases that are onto the Google Play store.
 
-```/js/toc.js```
+```javascript:/js/toc.js```
