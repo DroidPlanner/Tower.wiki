@@ -5,3 +5,5 @@ Our branching model is based off the [nvie branching model](http://nvie.com/post
 - release-x.y.z - Code from the `develop` branch that's being evaluated / tested (via beta releases) for production release.
 
 - [master](https://github.com/DroidPlanner/Tower/tree/master) - Production releases that are onto the Google Play store.
+
+```/js/toc.js```
